@@ -1,0 +1,17 @@
+# Media and local hardware assignments
+video/
+*.mp4
+*.mov
+*.webm
+*.avi
+*.zip
+/app/devices.json
+/app/bindings.json
+
+# Local development
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+Thumbs.db

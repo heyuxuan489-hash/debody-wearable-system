@@ -1,0 +1,15 @@
+{
+  "simulation": false,
+  "bindings": [
+    {
+      "action": "kaihetiao",
+      "rfid_uid": "00 00 00 02",
+      "ble_name": "MotionSense_02"
+    },
+    {
+      "action": "zhuanzhuan",
+      "rfid_uid": "00 00 00 01",
+      "ble_name": "MotionSense_01"
+    }
+  ]
+}
