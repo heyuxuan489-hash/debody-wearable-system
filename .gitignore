@@ -5,8 +5,8 @@ video/
 *.webm
 *.avi
 *.zip
-/app/devices.json
-/app/bindings.json
+/python-code/devices.json
+/python-code/bindings.json
 
 # Local development
 __pycache__/
